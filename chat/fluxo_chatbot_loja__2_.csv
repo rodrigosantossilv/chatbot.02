@@ -1,0 +1,31 @@
+﻿Encerrar Chat,"""sair""",Atendimento encerrado. Obrigado pela preferência!
+Saudação (Iniciar atendimento),"""oi"", ""olá"", ""ola"", ""bom dia"", ""boa tarde"", ""boa noite"", ""tudo bem"", ""tudo bom"", ""boa noite"", ""bom tarde"", ""bom noite""","Olá! Seja bem-vindo(a) à nossa loja. Trabalhamos com: Camisetas, Camisas, Calças e Vestidos. Qual produto você deseja visualizar?"
+Erro (Não usar saudação),"""(qualquer outra mensagem)""",Olá! Digite uma saudação para iniciar o atendimento.
+Continuar comprando,"""sim"", ""continuar"", ""quero continuar"", ""sim continuar""","Temos os seguintes produtos disponíveis: Camisetas, Camisas, Calças, Vestidos. Qual produto você deseja?"
+Não continuar,"""não"", ""nao"", ""nâo"", ""naõ"", ""nao quero"", ""nao obrigado"", ""não obrigado""",Tudo bem! Estaremos à disposição quando desejar. Obrigado pela preferência!
+Escolher Camiseta/Camisa,"""camisa"", ""camisas"", ""camiseta"", ""camisetas"", ""camisetа"", ""camizeta"", ""camizetas"", ""camiza"", ""camizas"", ""camiça"", ""camiças""","Produto selecionado: Camiseta. Valor: R$ 99,90. Tamanhos disponíveis: PP, P, M, G e GG. Informe o tamanho desejado."
+Escolher Calça,"""calça"", ""calca"", ""calças"", ""calcas"", ""cauça"", ""calsa"", ""calsas"", ""calças"", ""calca"", ""calças""","Produto selecionado: Calça. Valor: R$ 149,90. Tamanhos disponíveis: PP, P, M, G e GG. Informe o tamanho desejado."
+Escolher Vestido,"""vestido"", ""vestidos"", ""vestido"", ""vestidos"", ""veistido"", ""veistidos"", ""vetido"", ""vetidos""","Produto selecionado: Vestido. Valor: R$ 199,90. Tamanhos disponíveis: PP, P, M, G e GG. Informe o tamanho desejado."
+Erro (Produto não reconhecido),"""(qualquer outra mensagem)""","Não consegui entender. Produtos disponíveis: Camisetas, Camisas, Calças e Vestidos. Você pode repetir a pergunta. Ou entrar em contato com um atendente. Telefone: (75) 99999-9999"
+Escolher tamanho válido,"""pp"", ""p"", ""m"", ""g"", ""gg"", ""PP"", ""P"", ""M"", ""G"", ""GG""",Tamanho {tamanho} selecionado. Deseja adicionar o produto ao carrinho?
+Erro (Tamanho inválido),"""(qualquer outra mensagem)""","Tamanho inválido. Escolha entre PP, P, M, G ou GG."
+Adicionar ao carrinho,"""sim"", ""adicionar"", ""quero"", ""adiconar"", ""adcionar"", ""adcioar"", ""sim quero"", ""quero adicionar""",{produto} tamanho {tamanho} adicionada ao carrinho. Deseja finalizar a compra?
+Não adicionar ao carrinho,"""não"", ""nao"", ""nâo"", ""naõ"", ""nao quero"", ""nao adicionar"", ""não quero""",Tudo bem. Deseja continuar comprando?
+Erro (Resposta não reconhecida),"""(qualquer outra mensagem)""",Não consegui entender. Deseja adicionar o produto ao carrinho? Responda com SIM ou NÃO.
+Finalizar compra,"""sim"", ""finalizar"", ""pagar"", ""finalisar"", ""finalizare"", ""pagare"", ""pago"", ""sim finalizar"", ""quero pagar""","Qual será a forma de pagamento? PIX, Crédito, Débito, Boleto"
+Não finalizar,"""não"", ""nao"", ""nâo"", ""naõ"", ""nao quero"", ""não quero finalizar""",Tudo bem. Deseja continuar comprando?
+Erro (Resposta não reconhecida),"""(qualquer outra mensagem)""",Não consegui entender. Deseja finalizar a compra?
+Pagar com PIX,"""pix"", ""PIX"", ""pics"", ""piks"", ""px""",Pagamento via PIX selecionado. Informe o endereço para entrega.
+Pagar com Crédito,"""credito"", ""crédito"", ""creditu"", ""creditu"", ""cartao credito"", ""cartão crédito"", ""credto"", ""credtio"", ""cartao de credito""",Cartão de crédito selecionado. Em quantas vezes deseja parcelar?
+Pagar com Débito,"""debito"", ""débito"", ""debitu"", ""débitu"", ""cartao debito"", ""cartão débito"", ""debto"", ""cartao de debito""",Cartão de débito selecionado. Informe o endereço para entrega.
+Pagar com Boleto,"""boleto"", ""boletos"", ""boletu"", ""bolet"", ""boleto bancario"", ""boleto bancário""",Pagamento via boleto selecionado. Informe o endereço para entrega.
+Erro (Pagamento inválido),"""(qualquer outra mensagem)""","Forma de pagamento inválida. Escolha PIX, Crédito, Débito ou Boleto."
+Informar parcelas,"""apenas números (ex: 2, 3)""",Compra parcelada em {parcelas}x. Informe o endereço para entrega.
+Erro (Caracteres inválidos),"""letras ou símbolos""","Digite apenas números. Exemplo: 2, 3, 4..."
+Informar endereço válido,"""texto com 5 ou mais caracteres""",Endereço recebido com sucesso! Seu pedido será entregue entre 4 e 10 dias úteis. Deseja acompanhar a entrega?
+Erro (Endereço curto),"""texto com menos de 5 caracteres""",Endereço inválido. Digite um endereço completo.
+Acompanhar entrega,"""sim"", ""acompanhar"", ""aconpanhar"", ""acompanher"", ""acompanhar entrega"", ""sim acompanhar"", ""quero acompanhar""",Seu pedido está em preparação. Código de rastreio: BR123456789. Você receberá atualizações da entrega.
+Não acompanhar entrega,"""não"", ""nao"", ""nâo"", ""naõ"", ""nao quero"", ""não quero acompanhar""",Tudo bem. Pedido finalizado com sucesso!
+Erro (Resposta não reconhecida),"""(qualquer outra mensagem)""",Responda com SIM ou NÃO.
+Agradecimento / Despedida,"""obrigado"", ""obrigada"", ""valeu"", ""obrigadu"", ""obrigdo"", ""brigado"", ""brigada"", ""vlw"", ""obg"", ""grato"", ""grata""",Nós que agradecemos pela preferência! Esperamos você novamente em nossa loja. Atendimento encerrado.
+Erro (Não encerrou corretamente),"""(qualquer outra mensagem)""","Caso deseje encerrar o atendimento, digite 'obrigado'."
